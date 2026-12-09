@@ -4,10 +4,11 @@ This workflow converts left-white GIFTI surfaces to corresponding OBJ meshes,
 builds a shared eigenbasis, trains a CNN VAE, fits a Gaussian mixture, generates
 meshes and evaluates them.
 
-The example commands use **1,000 eigenmodes**, **seed 2032**, **220 training
+The example commands use **2,200 eigenmodes**, **seed 2032**, **220 training
 epochs** and **100 generated meshes**. The split is created automatically.
 With ten input subjects, it contains six training, two validation and two
-test subjects.
+test subjects. To reproduce the recorded full-cohort result, see
+[Reproduce the recorded 2,200-mode baseline](#reproduce-the-recorded-2200-mode-baseline).
 
 ## 1. Prepare the software and inputs
 
@@ -50,8 +51,8 @@ set "CORTICAL_GIFTI=%CORTICAL_ROOT%\input_surfaces"
 set "CORTICAL_ENV=%CORTICAL_ROOT%\env"
 set "CORTICAL_WB=C:\path\to\workbench\bin_windows64\wb_command.exe"
 set "CORTICAL_TEMPLATES=%CORTICAL_ROOT%\templates"
-set "CORTICAL_RESULTS=%CORTICAL_ROOT%\results\run_1000_01"
-set "CORTICAL_MODES=1000"
+set "CORTICAL_RESULTS=%CORTICAL_ROOT%\results\run_2200_01"
+set "CORTICAL_MODES=2200"
 cd /d "%CORTICAL_CODE%"
 ```
 
@@ -129,7 +130,7 @@ python -B -u preprocessing\cortical_common.py ^
   --modes %CORTICAL_MODES%
 ```
 
-The command above uses 1,000 modes with the settings in step 2. It solves the
+The command above uses 2,200 modes with the settings in step 2. It solves the
 eigenproblem once on subject 100206, then uses that basis for every subject.
 If using another cohort, select a reference subject present in that cohort.
 The automatic split keeps the reference in training.
@@ -199,10 +200,10 @@ modes or fewer, the spread CSV has only its header and the plot states that
 no modes above 600 are retained. All seven mesh-based SPANGY bands are still
 measured. Calibration factors have not been retuned for other mode counts.
 
-The 1,000-mode run uses pooling lengths `750,545,406`, five loss ranges and
-11 applicable evaluation criteria. The 2,200-mode defaults and 13 criteria
-remain unchanged. Different mode counts require newly trained models and
-are different experiments from the recorded baseline.
+The 2,200-mode example uses pooling lengths `1650,1200,893`, seven loss ranges
+and 13 evaluation criteria. For comparison, 1,000 modes use `750,545,406`,
+five loss ranges and 11 criteria. Different mode counts require newly trained
+models and are different experiments from the recorded baseline.
 
 To use an existing split, add this option to the training command in step 7:
 
@@ -217,10 +218,12 @@ used automatically.
 
 ## Reproduce the recorded 2,200-mode baseline
 
-The recorded baseline used 1,063 subjects, a fixed 851/106/106 split and a
-saved 2,200-mode common basis. After software setup, use its original inputs
-and the bundled split. Replace the input placeholder with the folder
-containing those saved meshes and choose a new output directory:
+To reproduce the recorded result, use the original 1,063 common-reference
+OBJ meshes, their original saved 2,200-mode basis in `_reference`, and the
+bundled 851/106/106 split. Keep the original settings and pinned environment.
+Step 7 creates a new split automatically; it does not select the original
+assignments. After software setup, replace the input placeholder below with
+the original saved-input folder and choose a new output directory:
 
 ```bat
 python -B -u run_pipeline.py ^
@@ -232,11 +235,20 @@ python -B -u run_pipeline.py ^
 ```
 
 This route skips raw conversion and eigensolving. In the earlier fresh Conda
-verification, the same saved inputs reproduced all 220 training-history rows
+verification, these saved inputs reproduced all 220 training-history rows
 and 100 generated OBJ files exactly; 65 compared evaluation columns agreed
-within relative and absolute tolerance 1e-10. A new basis or different hardware
-and software can give different numbers. See [VERIFICATION.md](VERIFICATION.md)
-for the scope of those checks.
+within relative and absolute tolerance 1e-10.
+
+Using 2,200 modes and seed 2032 alone does not guarantee the original result.
+A recomputed basis, a different split or a smaller cohort can change the
+numbers. The ten-subject example and public sample do not reproduce the
+original full-cohort result. Different hardware or software can also affect
+numerical agreement.
+
+The mode-count updates passed component checks, but the current revision
+has not had another full 220-epoch reproduction run. The full-run comparison
+above applies to the earlier verified revision. See
+[VERIFICATION.md](VERIFICATION.md) for those recorded checks.
 
 ## Sample file for running the code
 
@@ -249,7 +261,7 @@ Use this file to run GIFTI-to-OBJ conversion and eigenmode decomposition:
 ```bat
 python -B -u run_public_sample.py ^
   --out "%CORTICAL_ROOT%\results\public_sample_01" ^
-  --modes 1000
+  --modes 2200
 ```
 
 The sample command uses the same eigensolver as the cohort workflow and
