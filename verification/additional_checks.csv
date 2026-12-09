@@ -1,0 +1,14 @@
+check,passed,detail
+synthetic_48_vertex_12_mode_eigensolve_matches_original,True,"eigenvalues, basis and vertex masses exactly equal"
+synthetic_basis_mass_orthogonality,True,maximum error 6.66e-16
+help: run_pipeline.py,True,exit code 0
+help: generate_meshes.py,True,exit code 0
+help: check_setup.py,True,exit code 0
+help: preprocessing/gii_to_obj.py,True,exit code 0
+help: preprocessing/cortical_common.py,True,exit code 0
+help: evaluation/evaluate.py,True,exit code 0
+all_python_files_compile,True,22 files
+nonfinite_OBJ_rejected,True,ValueError
+wrong_split_cohort_rejected,True,ValueError
+missing_input_fails_before_output_creation,True,nonzero exit and clear message
+optional_all_coefficient_subject_evaluator,True,2 reference subjects and 2 generated meshes; complete; no JSON

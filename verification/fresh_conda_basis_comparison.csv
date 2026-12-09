@@ -1,0 +1,6 @@
+array,shape,exact,maximum_absolute_difference
+phi,"(40962, 2200)",False,1.59433403978948e-12
+mass,"(40962,)",True,0.0
+eigenvalues,"(2200,)",False,1.734723475976807e-15
+faces,"(81920, 3)",True,0.0
+reference_vertices,"(40962, 3)",True,0.0

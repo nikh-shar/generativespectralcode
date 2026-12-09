@@ -1,0 +1,16 @@
+file,array,exact,maximum_absolute_difference
+prepared_data/reference.npz,file contents,True,
+prepared_data/splits.json,file contents,True,
+prepared_data/dataset.npz,coefficients,True,0.0
+prepared_data/dataset.npz,subjects,True,
+training/normalization.npz,mean,True,0.0
+training/normalization.npz,scale,True,0.0
+training/calibration.npz,center,True,0.0
+training/calibration.npz,shift,True,0.0
+training/calibration.npz,gain,True,0.0
+meshes_100/latent_codes.npz,draw,True,0.0
+meshes_100/latent_codes.npz,z,True,0.0
+training/gmm.pt,weights,True,0.0
+training/gmm.pt,means,True,0.0
+training/gmm.pt,factors,True,0.0
+training/vae/epoch_220.pt,all model tensors,True,0.0

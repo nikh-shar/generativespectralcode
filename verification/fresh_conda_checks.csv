@@ -1,0 +1,25 @@
+check,expected,observed,passed
+documented workflow commands,5 commands completed successfully,5,True
+pip dependency consistency,No broken requirements found.,No broken requirements found.,True
+synthetic CUDA setup,PASS,PASS,True
+native cuDSS computations,PASS,PASS,True
+original cohort,1063,1063,True
+original split preserved,byte-identical,byte-identical,True
+full GIFTI conversion,1063,1063,True
+converted OBJ equality,1063,1063,True
+common-basis reconstructions,1063,1063,True
+finite reconstruction errors,all finite,all finite,True
+fresh eigensolve executed,2200 modes computed,Computing the reference eigenbasis with 2200 modes,True
+new reference basis shape,"(40962, 2200)","(40962, 2200)",True
+reference mesh faces,"(81920, 3)","(81920, 3)",True
+prepared coefficient tensor,"(1063, 2200, 3)","(1063, 2200, 3)",True
+training epochs,220,220,True
+finite training history,all finite,all finite,True
+generated mesh count,100,100,True
+evaluation status,complete,complete,True
+evaluation reference split,test,test,True
+reference cohort,106,106,True
+scored generated cohort,100,100,True
+evaluation png plots,5,5,True
+evaluation pdf plots,5,5,True
+research output JSON files,only prepared_data/splits.json,{recomputed_basis_run}/prepared_data/splits.json,True

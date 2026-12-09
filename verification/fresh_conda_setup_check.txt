@@ -1,0 +1,11 @@
+numpy: 2.5.2
+scipy: 1.18.1
+torch: 2.14.0+cu132
+matplotlib: 3.11.1
+nibabel: 5.4.2
+threadpoolctl: 3.6.0
+GPU: NVIDIA GeForce RTX 5060 Ti
+[W1207 22:29:24.000000000 Context.cpp:512] Warning: torch.backends.cuda.preferred_linalg_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator ())
+Trainable parameters: 36551124
+PASS: model sampling, deterministic forward pass, three-term loss, gradients and cuDSS loading.
+Synthetic setup check only; no thesis results or output files were produced.

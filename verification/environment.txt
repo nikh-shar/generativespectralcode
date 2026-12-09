@@ -1,0 +1,14 @@
+Python: 3.12.0
+OS: Windows-10-10.0.19044-SP0
+NumPy: 2.5.2
+SciPy: 1.18.1
+PyTorch: 2.14.0+cu132
+Matplotlib: 3.11.1
+NiBabel: 5.4.2
+threadpoolctl: 3.6.0
+cuDSS: 0.8.0.10
+CUDA runtime: 13.2
+NVIDIA driver: 616.92
+GPU: NVIDIA GeForce RTX 5060 Ti, 16 GB
+RAM: 31.92 GiB visible
+Connectome Workbench: 2.2.1; commit 01164ffa47f2778088bd6ff472ec9cd9a57f5b42

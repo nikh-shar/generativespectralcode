@@ -1,0 +1,11 @@
+Python executable: {environment}\python.exe
+Python prefix: {environment}
+Python version: 3.12.0 | packaged by conda-forge | (main, Oct  3 2023, 08:26:13) [MSC v.1935 64 bit (AMD64)]
+PYTHONNOUSERSITE=1; CUDSS_LIBRARY unset; new environment created from repository environment.yml.
+numpy: {environment}\Lib\site-packages\numpy\__init__.py
+scipy: {environment}\Lib\site-packages\scipy\__init__.py
+torch: {environment}\Lib\site-packages\torch\__init__.py
+matplotlib: {environment}\Lib\site-packages\matplotlib\__init__.py
+nibabel: {environment}\Lib\site-packages\nibabel\__init__.py
+threadpoolctl: {environment}\Lib\site-packages\threadpoolctl.py
+cuDSS from new environment: {environment}\Lib\site-packages\nvidia\cu13\bin\cudss64_0.dll

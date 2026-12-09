@@ -1,0 +1,6 @@
+Python: {environment}\python.exe
+cuDSS: {environment}\Lib\site-packages\nvidia\cu13\bin\cudss64_0.dll
+PASS real factorization/solve: negative eigenvalues=0; residual=0
+PASS real factorization/solve: negative eigenvalues=1; residual=0
+PASS complex factorization/solve: residual=4.45e-16
+PASS: native cuDSS factorization, refactorization, inertia and real/complex solves.

@@ -1,0 +1,3 @@
+subject,resampled_obj_bytes_equal,common_obj_bytes_equal,coefficients_exact,coefficients_max_absolute_difference
+100206,True,True,True,0.0
+100307,True,True,True,0.0

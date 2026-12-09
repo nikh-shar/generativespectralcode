@@ -1,0 +1,8 @@
+# Install CUDA-enabled PyTorch first, using the README command.
+# These are the directly used package versions in the verified environment.
+numpy==2.5.2
+scipy==1.18.1
+matplotlib==3.11.1
+nibabel==5.4.2
+threadpoolctl==3.6.0
+nvidia-cudss-cu13==0.8.0.10

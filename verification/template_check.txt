@@ -1,0 +1,3 @@
+HCPpipelines template revision: ec7295569797d08deae36df1821bb07e40c65cea
+fs_LR-deformed_to-fsaverage.L.sphere.32k_fs_LR.surf.gii: bytes_equal=True; all_arrays_equal=True
+fsaverage6_std_sphere.L.41k_fsavg_L.surf.gii: bytes_equal=True; all_arrays_equal=True

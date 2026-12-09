@@ -1,0 +1,12 @@
+file,array,exact,maximum_absolute_difference
+normalization.npz,mean,True,0.0
+normalization.npz,scale,True,0.0
+calibration.npz,center,True,0.0
+calibration.npz,shift,True,0.0
+calibration.npz,gain,True,0.0
+latent_codes.npz,draw,True,0.0
+latent_codes.npz,z,True,0.0
+gmm.pt,weights,True,0.0
+gmm.pt,means,True,0.0
+gmm.pt,factors,True,0.0
+epoch_220.pt,all_model_tensors,True,0.0

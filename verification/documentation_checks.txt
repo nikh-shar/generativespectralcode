@@ -1,0 +1,15 @@
+Comment verification: 8 December 2026
+PASS: all 22 Python files compile.
+PASS: all 122 functions and methods have short # comments.
+PASS: no module, class or function docstrings remain.
+PASS: executable calculations match the previous version.
+PASS: command help uses explicit descriptions instead of module docstrings.
+PASS: settings, dependencies, split assignments and measured results are unchanged.
+PASS: data/splits.json remains the only JSON file.
+PASS: check_setup.py --help
+PASS: evaluation/evaluate.py --help
+PASS: generate_meshes.py --help
+PASS: preprocessing/cortical_common.py --help
+PASS: preprocessing/gii_to_obj.py --help
+PASS: run_pipeline.py --help
+Full training and CUDA calculations were not repeated for comment-only changes.

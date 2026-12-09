@@ -1,0 +1,12 @@
+Figure styling verification: 8 December 2026
+Source: saved-input control, 100 generated meshes and 106 test references.
+PASS: all plotted values match their saved CSV measurements exactly.
+PASS: all error-bar endpoints preserve mean plus/minus one sample SD.
+PASS: ratio labels are 0.931, 0.894 and 0.885.
+PASS: source-cohort labels are not presented as test-cohort labels.
+PASS: five PNGs and five PDFs exported; all five PDFs rendered for review.
+PASS: source measurement tables remain byte-identical.
+Style: grayscale bars, serif labels, shaded targets and dashed references.
+Dashboard: two vertically stacked comparison panels without a caption or figure number.
+Training and evaluation measurements were not rerun for the figure restyling.
+PASS: revised dashboard visually reviewed; no caption or figure number.
